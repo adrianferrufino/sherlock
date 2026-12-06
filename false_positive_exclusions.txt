@@ -1,5 +1,6 @@
 Airliners
 AniWorld
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
