@@ -1,10 +1,11 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Blogger
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -33,6 +34,8 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
+WordPress
 YandexMusic
 authorSTREAM
 dailykos
@@ -44,3 +47,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
