@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -7,13 +6,14 @@ Archive.org
 BabyRu
 Championat
 Chatujme.cz
+Codecademy
 Codolio
-DeviantArt
 Discord.bio
+Flipboard
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -33,6 +33,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,6 +46,4 @@ hunting
 igromania
 interpals
 mercadolivre
-opennet
 social.tchncs.de
-xHamster
