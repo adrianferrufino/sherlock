@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -47,4 +45,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
