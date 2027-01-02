@@ -1,19 +1,20 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
+BoardGameGeek
+Carbonmade
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gravatar
 Hashnode
 Hubski
 Instapaper
@@ -49,3 +50,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
